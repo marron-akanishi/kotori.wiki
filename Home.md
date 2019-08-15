@@ -1,1 +1,2 @@
-Welcome to the kotori wiki!
+# Kotori ヘルプページ  
+ここでは、技術的な情報も含めたすべての機能を説明してあります。
