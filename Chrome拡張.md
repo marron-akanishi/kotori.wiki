@@ -1,9 +1,9 @@
 MisakiというChrome拡張機能を利用することで対応ページにおいて所有状態を確認できるようになります。  
-[Misaki-chrome](https://github.com/marron-akanishi/Misaki-chrome)
+Chromeウェブストア：[Misaki](https://chrome.google.com/webstore/detail/fckolnnbohdhdnpleglckaednoiifpjp)
+GitHub：[Misaki-chrome](https://github.com/marron-akanishi/Misaki-chrome)
 
 ## 導入について  
-導入方法はMisaki-chromeのReadmeをご確認ください。  
-パッケージ化していないため、少々面倒です。  
+Chromeウェブストアから導入可能です。  
 
 ## APIキーについて  
 APIキーはKotoriの設定画面より発行できます。  
