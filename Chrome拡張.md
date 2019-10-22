@@ -1,5 +1,5 @@
 MisakiというChrome拡張機能を利用することで対応ページにおいて所有状態を確認できるようになります。  
-Chromeウェブストア：[Misaki](https://chrome.google.com/webstore/detail/fckolnnbohdhdnpleglckaednoiifpjp)
+Chromeウェブストア：[Misaki](https://chrome.google.com/webstore/detail/fckolnnbohdhdnpleglckaednoiifpjp)  
 GitHub：[Misaki-chrome](https://github.com/marron-akanishi/Misaki-chrome)
 
 ## 導入について  
